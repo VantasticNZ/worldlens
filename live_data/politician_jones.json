@@ -1366,6 +1366,11 @@
       "date": "2026-11-28T13:47:14.251315Z",
       "notes": "No results",
       "new_items": false
+    },
+    {
+      "date": "2026-11-29T13:53:55.089104Z",
+      "notes": "No results",
+      "new_items": false
     }
   ],
   "sources_log": [
@@ -1509,5 +1514,5 @@
       ]
     }
   ],
-  "last_updated": "2026-11-28T13:47:14.251364Z"
+  "last_updated": "2026-11-29T13:53:55.089152Z"
 }
