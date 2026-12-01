@@ -1,88 +1,21 @@
 {
-  "generated": "2026-11-30T16:26:30.598653Z",
+  "generated": "2026-12-01T23:23:05.750965Z",
   "files": {
-    "politician_trump_us": {
-      "last_updated": "2026-11-30T16:25:55.418521Z",
-      "lie_count": 97,
+    "politician_seymour": {
+      "last_updated": "2026-12-01T23:19:57.126335Z",
+      "lie_count": 0,
       "event_count": 20,
-      "post_count": 10,
-      "vote_count": 1,
-      "sources": [
-        [
-          "RSS (2 articles from NZ/intl media)",
-          "Tavily: Donald Trump lie fact check 2026",
-          "Tavily: Donald Trump policy contradiction 2026"
-        ]
-      ]
-    },
-    "politician_starmer_uk": {
-      "last_updated": "2026-11-30T16:26:29.596828Z",
-      "lie_count": 35,
-      "event_count": 20,
-      "post_count": 15,
+      "post_count": 1,
       "vote_count": 0,
       "sources": [
         [
-          "Tavily: Keir Starmer contradiction promise broke",
-          "Tavily: Keir Starmer statement 2026"
-        ]
-      ]
-    },
-    "politician_jones": {
-      "last_updated": "2026-11-30T16:24:35.837084Z",
-      "lie_count": 31,
-      "event_count": 20,
-      "post_count": 7,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Shane Jones NZ First controversy 2026",
-          "Tavily: Shane Jones statement tweet 2026"
-        ]
-      ]
-    },
-    "politician_hipkins": {
-      "last_updated": "2026-11-30T16:25:23.446688Z",
-      "lie_count": 26,
-      "event_count": 20,
-      "post_count": 14,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Chris Hipkins Labour statement 2026",
-          "Tavily: Chris Hipkins contradiction 2026"
-        ]
-      ]
-    },
-    "politician_luxon": {
-      "last_updated": "2026-11-30T16:23:46.055888Z",
-      "lie_count": 51,
-      "event_count": 20,
-      "post_count": 43,
-      "vote_count": 1,
-      "sources": [
-        [
-          "RSS (2 articles from NZ/intl media)",
-          "Tavily: Christopher Luxon lie contradiction 2026",
-          "Tavily: Christopher Luxon statement tweet social"
-        ]
-      ]
-    },
-    "politician_willis": {
-      "last_updated": "2026-11-30T16:24:50.840076Z",
-      "lie_count": 19,
-      "event_count": 20,
-      "post_count": 15,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Nicola Willis finance minister contradic",
-          "Tavily: Nicola Willis statement 2026"
+          "Tavily: David Seymour ACT contradiction fact che",
+          "Tavily: David Seymour statement 2026"
         ]
       ]
     },
     "politician_peters": {
-      "last_updated": "2026-11-30T16:24:01.184524Z",
+      "last_updated": "2026-12-01T23:19:38.187855Z",
       "lie_count": 36,
       "event_count": 20,
       "post_count": 22,
@@ -95,21 +28,22 @@
         ]
       ]
     },
-    "politician_seymour": {
-      "last_updated": "2026-11-30T16:24:20.647645Z",
-      "lie_count": 0,
+    "politician_bishop": {
+      "last_updated": "2026-12-01T23:21:18.688714Z",
+      "lie_count": 43,
       "event_count": 20,
-      "post_count": 1,
-      "vote_count": 0,
+      "post_count": 21,
+      "vote_count": 1,
       "sources": [
         [
-          "Tavily: David Seymour ACT contradiction fact che",
-          "Tavily: David Seymour statement 2026"
+          "RSS (1 articles from NZ/intl media)",
+          "Tavily: Chris Bishop housing minister statement ",
+          "Tavily: Chris Bishop housing contradiction 2026"
         ]
       ]
     },
     "politician_swarbrick": {
-      "last_updated": "2026-11-30T16:25:40.102491Z",
+      "last_updated": "2026-12-01T23:22:03.343659Z",
       "lie_count": 3,
       "event_count": 20,
       "post_count": 18,
@@ -121,8 +55,22 @@
         ]
       ]
     },
+    "politician_trump_us": {
+      "last_updated": "2026-12-01T23:22:24.705585Z",
+      "lie_count": 97,
+      "event_count": 20,
+      "post_count": 10,
+      "vote_count": 1,
+      "sources": [
+        [
+          "RSS (2 articles from NZ/intl media)",
+          "Tavily: Donald Trump lie fact check 2026",
+          "Tavily: Donald Trump policy contradiction 2026"
+        ]
+      ]
+    },
     "politician_albanese_au": {
-      "last_updated": "2026-11-30T16:26:14.938117Z",
+      "last_updated": "2026-12-01T23:22:43.807929Z",
       "lie_count": 1,
       "event_count": 20,
       "post_count": 4,
@@ -134,17 +82,69 @@
         ]
       ]
     },
-    "politician_bishop": {
-      "last_updated": "2026-11-30T16:25:06.224438Z",
-      "lie_count": 43,
+    "politician_jones": {
+      "last_updated": "2026-12-01T23:20:26.994189Z",
+      "lie_count": 31,
       "event_count": 20,
-      "post_count": 21,
+      "post_count": 7,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Shane Jones NZ First controversy 2026",
+          "Tavily: Shane Jones statement tweet 2026"
+        ]
+      ]
+    },
+    "politician_luxon": {
+      "last_updated": "2026-12-01T23:19:19.150714Z",
+      "lie_count": 51,
+      "event_count": 20,
+      "post_count": 43,
       "vote_count": 1,
       "sources": [
         [
-          "RSS (1 articles from NZ/intl media)",
-          "Tavily: Chris Bishop housing minister statement ",
-          "Tavily: Chris Bishop housing contradiction 2026"
+          "RSS (2 articles from NZ/intl media)",
+          "Tavily: Christopher Luxon lie contradiction 2026",
+          "Tavily: Christopher Luxon statement tweet social"
+        ]
+      ]
+    },
+    "politician_starmer_uk": {
+      "last_updated": "2026-12-01T23:23:04.749095Z",
+      "lie_count": 35,
+      "event_count": 20,
+      "post_count": 15,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Keir Starmer contradiction promise broke",
+          "Tavily: Keir Starmer statement 2026"
+        ]
+      ]
+    },
+    "politician_hipkins": {
+      "last_updated": "2026-12-01T23:21:40.102384Z",
+      "lie_count": 26,
+      "event_count": 20,
+      "post_count": 14,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Chris Hipkins Labour statement 2026",
+          "Tavily: Chris Hipkins contradiction 2026"
+        ]
+      ]
+    },
+    "politician_willis": {
+      "last_updated": "2026-12-01T23:20:50.357800Z",
+      "lie_count": 19,
+      "event_count": 20,
+      "post_count": 15,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Nicola Willis finance minister contradic",
+          "Tavily: Nicola Willis statement 2026"
         ]
       ]
     }
