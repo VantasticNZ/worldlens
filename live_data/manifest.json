@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T18:38:49.356268Z",
+  "generated": "2026-12-10T20:29:55.905867Z",
   "files": {
     "politician_seymour": {
-      "last_updated": "2026-12-09T18:35:37.316200Z",
+      "last_updated": "2026-12-10T20:26:50.173492Z",
       "lie_count": 0,
       "event_count": 20,
       "post_count": 1,
@@ -15,7 +15,7 @@
       ]
     },
     "politician_peters": {
-      "last_updated": "2026-12-09T18:35:09.316118Z",
+      "last_updated": "2026-12-10T20:26:25.953204Z",
       "lie_count": 36,
       "event_count": 20,
       "post_count": 22,
@@ -29,7 +29,7 @@
       ]
     },
     "politician_bishop": {
-      "last_updated": "2026-12-09T18:36:52.806555Z",
+      "last_updated": "2026-12-10T20:28:03.103932Z",
       "lie_count": 43,
       "event_count": 20,
       "post_count": 21,
@@ -43,7 +43,7 @@
       ]
     },
     "politician_swarbrick": {
-      "last_updated": "2026-12-09T18:37:41.463279Z",
+      "last_updated": "2026-12-10T20:28:51.809513Z",
       "lie_count": 3,
       "event_count": 20,
       "post_count": 18,
@@ -56,7 +56,7 @@
       ]
     },
     "politician_trump_us": {
-      "last_updated": "2026-12-09T18:38:03.249572Z",
+      "last_updated": "2026-12-10T20:29:13.265711Z",
       "lie_count": 97,
       "event_count": 20,
       "post_count": 10,
@@ -70,7 +70,7 @@
       ]
     },
     "politician_albanese_au": {
-      "last_updated": "2026-12-09T18:38:26.974804Z",
+      "last_updated": "2026-12-10T20:29:35.723972Z",
       "lie_count": 1,
       "event_count": 20,
       "post_count": 4,
@@ -83,7 +83,7 @@
       ]
     },
     "politician_jones": {
-      "last_updated": "2026-12-09T18:36:00.358142Z",
+      "last_updated": "2026-12-10T20:27:13.095717Z",
       "lie_count": 31,
       "event_count": 20,
       "post_count": 7,
@@ -96,7 +96,7 @@
       ]
     },
     "politician_luxon": {
-      "last_updated": "2026-12-09T18:34:43.162415Z",
+      "last_updated": "2026-12-10T20:26:00.565035Z",
       "lie_count": 51,
       "event_count": 20,
       "post_count": 43,
@@ -110,7 +110,7 @@
       ]
     },
     "politician_starmer_uk": {
-      "last_updated": "2026-12-09T18:38:48.354441Z",
+      "last_updated": "2026-12-10T20:29:54.904251Z",
       "lie_count": 35,
       "event_count": 20,
       "post_count": 15,
@@ -123,7 +123,7 @@
       ]
     },
     "politician_hipkins": {
-      "last_updated": "2026-12-09T18:37:18.465000Z",
+      "last_updated": "2026-12-10T20:28:28.023682Z",
       "lie_count": 26,
       "event_count": 20,
       "post_count": 14,
@@ -136,7 +136,7 @@
       ]
     },
     "politician_willis": {
-      "last_updated": "2026-12-09T18:36:31.752889Z",
+      "last_updated": "2026-12-10T20:27:34.660748Z",
       "lie_count": 19,
       "event_count": 20,
       "post_count": 15,
