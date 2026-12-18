@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-17T11:24:06.880804Z",
+  "generated": "2026-12-18T10:56:50.687724Z",
   "files": {
-    "politician_seymour": {
-      "last_updated": "2026-12-17T11:21:24.578067Z",
-      "lie_count": 0,
+    "politician_hipkins": {
+      "last_updated": "2026-12-18T10:55:22.628079Z",
+      "lie_count": 26,
       "event_count": 20,
-      "post_count": 1,
+      "post_count": 14,
       "vote_count": 0,
       "sources": [
         [
-          "Tavily: David Seymour ACT contradiction fact che",
-          "Tavily: David Seymour statement 2026"
+          "Tavily: Chris Hipkins Labour statement 2026",
+          "Tavily: Chris Hipkins contradiction 2026"
         ]
       ]
     },
     "politician_peters": {
-      "last_updated": "2026-12-17T11:21:01.475456Z",
+      "last_updated": "2026-12-18T10:53:31.323794Z",
       "lie_count": 36,
       "event_count": 20,
       "post_count": 22,
@@ -28,35 +28,8 @@
         ]
       ]
     },
-    "politician_bishop": {
-      "last_updated": "2026-12-17T11:22:29.129321Z",
-      "lie_count": 43,
-      "event_count": 20,
-      "post_count": 21,
-      "vote_count": 1,
-      "sources": [
-        [
-          "RSS (1 articles from NZ/intl media)",
-          "Tavily: Chris Bishop housing minister statement ",
-          "Tavily: Chris Bishop housing contradiction 2026"
-        ]
-      ]
-    },
-    "politician_swarbrick": {
-      "last_updated": "2026-12-17T11:23:08.082907Z",
-      "lie_count": 3,
-      "event_count": 20,
-      "post_count": 18,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Chloe Swarbrick Green Party statement 20",
-          "Tavily: Chloe Swarbrick social media 2026"
-        ]
-      ]
-    },
     "politician_trump_us": {
-      "last_updated": "2026-12-17T11:23:28.166044Z",
+      "last_updated": "2026-12-18T10:56:10.558295Z",
       "lie_count": 97,
       "event_count": 20,
       "post_count": 10,
@@ -69,21 +42,8 @@
         ]
       ]
     },
-    "politician_albanese_au": {
-      "last_updated": "2026-12-17T11:23:45.529377Z",
-      "lie_count": 1,
-      "event_count": 20,
-      "post_count": 4,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Anthony Albanese contradiction fact chec",
-          "Tavily: Anthony Albanese statement 2026"
-        ]
-      ]
-    },
     "politician_jones": {
-      "last_updated": "2026-12-17T11:21:47.724157Z",
+      "last_updated": "2026-12-18T10:54:12.558279Z",
       "lie_count": 31,
       "event_count": 20,
       "post_count": 7,
@@ -95,8 +55,60 @@
         ]
       ]
     },
+    "politician_willis": {
+      "last_updated": "2026-12-18T10:54:34.846646Z",
+      "lie_count": 19,
+      "event_count": 20,
+      "post_count": 15,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Nicola Willis finance minister contradic",
+          "Tavily: Nicola Willis statement 2026"
+        ]
+      ]
+    },
+    "politician_seymour": {
+      "last_updated": "2026-12-18T10:53:50.334378Z",
+      "lie_count": 0,
+      "event_count": 20,
+      "post_count": 1,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: David Seymour ACT contradiction fact che",
+          "Tavily: David Seymour statement 2026"
+        ]
+      ]
+    },
+    "politician_starmer_uk": {
+      "last_updated": "2026-12-18T10:56:49.685743Z",
+      "lie_count": 35,
+      "event_count": 20,
+      "post_count": 15,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Keir Starmer contradiction promise broke",
+          "Tavily: Keir Starmer statement 2026"
+        ]
+      ]
+    },
+    "politician_swarbrick": {
+      "last_updated": "2026-12-18T10:55:44.521304Z",
+      "lie_count": 3,
+      "event_count": 20,
+      "post_count": 18,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Chloe Swarbrick Green Party statement 20",
+          "Tavily: Chloe Swarbrick social media 2026"
+        ]
+      ]
+    },
     "politician_luxon": {
-      "last_updated": "2026-12-17T11:20:38.367033Z",
+      "last_updated": "2026-12-18T10:53:10.348898Z",
       "lie_count": 51,
       "event_count": 20,
       "post_count": 43,
@@ -109,42 +121,30 @@
         ]
       ]
     },
-    "politician_starmer_uk": {
-      "last_updated": "2026-12-17T11:24:05.878809Z",
-      "lie_count": 35,
+    "politician_albanese_au": {
+      "last_updated": "2026-12-18T10:56:30.211317Z",
+      "lie_count": 1,
       "event_count": 20,
-      "post_count": 15,
+      "post_count": 4,
       "vote_count": 0,
       "sources": [
         [
-          "Tavily: Keir Starmer contradiction promise broke",
-          "Tavily: Keir Starmer statement 2026"
+          "Tavily: Anthony Albanese contradiction fact chec",
+          "Tavily: Anthony Albanese statement 2026"
         ]
       ]
     },
-    "politician_hipkins": {
-      "last_updated": "2026-12-17T11:22:48.376506Z",
-      "lie_count": 26,
+    "politician_bishop": {
+      "last_updated": "2026-12-18T10:54:59.540686Z",
+      "lie_count": 43,
       "event_count": 20,
-      "post_count": 14,
-      "vote_count": 0,
+      "post_count": 21,
+      "vote_count": 1,
       "sources": [
         [
-          "Tavily: Chris Hipkins Labour statement 2026",
-          "Tavily: Chris Hipkins contradiction 2026"
-        ]
-      ]
-    },
-    "politician_willis": {
-      "last_updated": "2026-12-17T11:22:09.347700Z",
-      "lie_count": 19,
-      "event_count": 20,
-      "post_count": 15,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Nicola Willis finance minister contradic",
-          "Tavily: Nicola Willis statement 2026"
+          "RSS (1 articles from NZ/intl media)",
+          "Tavily: Chris Bishop housing minister statement ",
+          "Tavily: Chris Bishop housing contradiction 2026"
         ]
       ]
     }
