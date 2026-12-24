@@ -1,62 +1,21 @@
 {
-  "generated": "2026-12-23T11:59:45.860703Z",
+  "generated": "2026-12-24T12:04:54.091057Z",
   "files": {
-    "politician_hipkins": {
-      "last_updated": "2026-12-23T11:58:11.399056Z",
-      "lie_count": 26,
+    "politician_albanese_au": {
+      "last_updated": "2026-12-24T12:04:36.495475Z",
+      "lie_count": 1,
       "event_count": 20,
-      "post_count": 14,
+      "post_count": 4,
       "vote_count": 0,
       "sources": [
         [
-          "Tavily: Chris Hipkins Labour statement 2026",
-          "Tavily: Chris Hipkins contradiction 2026"
-        ]
-      ]
-    },
-    "politician_peters": {
-      "last_updated": "2026-12-23T11:56:13.567167Z",
-      "lie_count": 36,
-      "event_count": 20,
-      "post_count": 22,
-      "vote_count": 0,
-      "sources": [
-        [
-          "RSS (1 articles from NZ/intl media)",
-          "Tavily: Winston Peters NZ First contradiction 20",
-          "Tavily: Winston Peters tweet statement 2026"
-        ]
-      ]
-    },
-    "politician_trump_us": {
-      "last_updated": "2026-12-23T11:58:57.934738Z",
-      "lie_count": 97,
-      "event_count": 20,
-      "post_count": 10,
-      "vote_count": 1,
-      "sources": [
-        [
-          "RSS (2 articles from NZ/intl media)",
-          "Tavily: Donald Trump lie fact check 2026",
-          "Tavily: Donald Trump policy contradiction 2026"
-        ]
-      ]
-    },
-    "politician_jones": {
-      "last_updated": "2026-12-23T11:56:58.829377Z",
-      "lie_count": 31,
-      "event_count": 20,
-      "post_count": 7,
-      "vote_count": 0,
-      "sources": [
-        [
-          "Tavily: Shane Jones NZ First controversy 2026",
-          "Tavily: Shane Jones statement tweet 2026"
+          "Tavily: Anthony Albanese contradiction fact chec",
+          "Tavily: Anthony Albanese statement 2026"
         ]
       ]
     },
     "politician_willis": {
-      "last_updated": "2026-12-23T11:57:22.687422Z",
+      "last_updated": "2026-12-24T12:02:41.889149Z",
       "lie_count": 19,
       "event_count": 20,
       "post_count": 15,
@@ -69,7 +28,7 @@
       ]
     },
     "politician_seymour": {
-      "last_updated": "2026-12-23T11:56:35.477476Z",
+      "last_updated": "2026-12-24T12:01:45.505133Z",
       "lie_count": 0,
       "event_count": 20,
       "post_count": 1,
@@ -81,8 +40,22 @@
         ]
       ]
     },
+    "politician_peters": {
+      "last_updated": "2026-12-24T12:01:15.866683Z",
+      "lie_count": 36,
+      "event_count": 20,
+      "post_count": 22,
+      "vote_count": 0,
+      "sources": [
+        [
+          "RSS (1 articles from NZ/intl media)",
+          "Tavily: Winston Peters NZ First contradiction 20",
+          "Tavily: Winston Peters tweet statement 2026"
+        ]
+      ]
+    },
     "politician_starmer_uk": {
-      "last_updated": "2026-12-23T11:59:44.858807Z",
+      "last_updated": "2026-12-24T12:04:53.089357Z",
       "lie_count": 35,
       "event_count": 20,
       "post_count": 15,
@@ -94,21 +67,22 @@
         ]
       ]
     },
-    "politician_swarbrick": {
-      "last_updated": "2026-12-23T11:58:36.655638Z",
-      "lie_count": 3,
+    "politician_trump_us": {
+      "last_updated": "2026-12-24T12:04:18.034082Z",
+      "lie_count": 97,
       "event_count": 20,
-      "post_count": 18,
-      "vote_count": 0,
+      "post_count": 10,
+      "vote_count": 1,
       "sources": [
         [
-          "Tavily: Chloe Swarbrick Green Party statement 20",
-          "Tavily: Chloe Swarbrick social media 2026"
+          "RSS (2 articles from NZ/intl media)",
+          "Tavily: Donald Trump lie fact check 2026",
+          "Tavily: Donald Trump policy contradiction 2026"
         ]
       ]
     },
     "politician_luxon": {
-      "last_updated": "2026-12-23T11:55:47.688695Z",
+      "last_updated": "2026-12-24T12:00:46.927476Z",
       "lie_count": 51,
       "event_count": 20,
       "post_count": 43,
@@ -121,21 +95,21 @@
         ]
       ]
     },
-    "politician_albanese_au": {
-      "last_updated": "2026-12-23T11:59:23.482959Z",
-      "lie_count": 1,
+    "politician_hipkins": {
+      "last_updated": "2026-12-24T12:03:38.459993Z",
+      "lie_count": 26,
       "event_count": 20,
-      "post_count": 4,
+      "post_count": 14,
       "vote_count": 0,
       "sources": [
         [
-          "Tavily: Anthony Albanese contradiction fact chec",
-          "Tavily: Anthony Albanese statement 2026"
+          "Tavily: Chris Hipkins Labour statement 2026",
+          "Tavily: Chris Hipkins contradiction 2026"
         ]
       ]
     },
     "politician_bishop": {
-      "last_updated": "2026-12-23T11:57:46.940418Z",
+      "last_updated": "2026-12-24T12:03:15.181492Z",
       "lie_count": 43,
       "event_count": 20,
       "post_count": 21,
@@ -145,6 +119,32 @@
           "RSS (1 articles from NZ/intl media)",
           "Tavily: Chris Bishop housing minister statement ",
           "Tavily: Chris Bishop housing contradiction 2026"
+        ]
+      ]
+    },
+    "politician_jones": {
+      "last_updated": "2026-12-24T12:02:11.824786Z",
+      "lie_count": 31,
+      "event_count": 20,
+      "post_count": 7,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Shane Jones NZ First controversy 2026",
+          "Tavily: Shane Jones statement tweet 2026"
+        ]
+      ]
+    },
+    "politician_swarbrick": {
+      "last_updated": "2026-12-24T12:03:58.812986Z",
+      "lie_count": 3,
+      "event_count": 20,
+      "post_count": 18,
+      "vote_count": 0,
+      "sources": [
+        [
+          "Tavily: Chloe Swarbrick Green Party statement 20",
+          "Tavily: Chloe Swarbrick social media 2026"
         ]
       ]
     }
